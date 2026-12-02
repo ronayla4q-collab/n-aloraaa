@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N'alora Crochet - Katalog Rajut &amp; Pola Digital</title>
+  <link rel="stylesheet" href="rona.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-flex">
+      <div class="brand">
+        <span class="brand-name">N'alora Crochet</span>
+        <small>Octopus &amp; Cherry Handmade</small>
+      </div>
+      <nav class="nav-links">
+        <a href="#produk">Produk</a>
+        <a href="#digital">Produk Digital</a>
+        <a href="#tentang">Tentang</a>
+      </nav>
+      <button type="button" id="open-cart-btn" class="cart-btn">
+        Keranjang (<span id="cart-count">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="tag">Tugas Kewirausahaan</span>
+        <h1>Aksesoris Rajut Octopus &amp; Cherry untuk Pemula</h1>
+        <p>
+          Berawal dari belajar bikin rajutan <strong>Mini Octopus</strong> dan <strong>Twin Cherry</strong>.
+          Di sini tersedia produk jadi sekaligus panduan pola digital (PDF) buat yang baru mulai merajut.
+        </p>
+        <div class="hero-actions">
+          <a href="#produk" class="btn btn-primary">Lihat Produk</a>
+          <a href="#digital" class="btn btn-outline">Cek Pola Digital</a>
+        </div>
+      </div>
+
+      <div class="hero-preview">
+        <div class="preview-card">
+          <div class="shape-box">
+            <!-- Nanti bisa diganti <img src="foto-octopus.jpg" alt="Mini Octopus"> -->
+            <div class="octopus-preview" id="hero-octopus">
+              <div class="octo-head">
+                <span class="eye left"></span>
+                <span class="eye right"></span>
+              </div>
+              <div class="octo-legs">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+          <h3>Mini Octopus</h3>
+          <p id="color-label">Warna: Ungu Muda</p>
+          <div class="color-picker">
+            <button type="button" class="swatch swatch-purple" data-color="#a855f7" data-name="Ungu Muda" title="Ungu Muda"></button>
+            <button type="button" class="swatch swatch-pink" data-color="#ec4899" data-name="Pink" title="Pink"></button>
+            <button type="button" class="swatch swatch-blue" data-color="#3b82f6" data-name="Biru" title="Biru"></button>
+          </div>
+        </div>
+
+        <div class="preview-card small-card">
+          <div class="cherry-preview">
+            <span class="cherry-stem"></span>
+            <span class="cherry-ball left-cherry"></span>
+            <span class="cherry-ball right-cherry"></span>
+          </div>
+          <h3>Twin Cherry</h3>
+          <p>Gantungan kunci ceri</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container section" id="produk">
+    <div class="section-head">
+      <div>
+        <h2>Daftar Produk</h2>
+        <p>Pilih aksesoris rajut fisik atau pola digital.</p>
+      </div>
+      <div class="filter-group">
+        <button type="button" class="filter-btn active" data-filter="semua">Semua</button>
+        <button type="button" class="filter-btn" data-filter="fisik">Aksesoris Rajut</button>
+        <button type="button" class="filter-btn" data-filter="digital">Produk Digital</button>
+      </div>
+    </div>
+
+    <div id="product-list" class="product-grid"></div>
+  </main>
+
+  <section class="section digital-box" id="digital">
+    <div class="container">
+      <h2>Kenapa Jual Produk Digital Juga?</h2>
+      <p>
+        Selain menjual gantungan kunci <strong>Octopus</strong> dan <strong>Cherry</strong>, pola rajut dalam bentuk
+        <strong>PDF / E-Book</strong> bisa dijual berulang tanpa stok fisik dan tanpa ongkir. Cocok dikembangkan
+        lagi kalau nanti sudah bikin pola baru seperti bunga, pouch, atau karakter lain.
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer" id="tentang">
+    <div class="container footer-flex">
+      <p><strong>N'alora Crochet</strong> - Proyek awal aksesoris rajut &amp; produk digital.</p>
+      <p>Siap dikembangkan lanjutan (foto asli, form WA/order, dll).</p>
+    </div>
+  </footer>
+
+  <!-- Modal Keranjang Sederhana -->
+  <div id="cart-modal" class="modal hidden">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>Keranjang</h3>
+        <button type="button" id="close-cart-btn" class="close-btn">&times;</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="modal-foot">
+        <div class="total-row">
+          <span>Total</span>
+          <strong id="cart-total">Rp 0</strong>
+        </div>
+        <button type="button" id="checkout-btn" class="btn btn-primary full-width">Buat Ringkasan Pesanan</button>
+        <div id="order-result" class="order-result hidden"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="rona.js"></script>
+</body>
+</html>
